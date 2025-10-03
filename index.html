@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘 저녁 뭐 먹지?</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+    h1 { color: #333; }
+    button { padding: 10px 20px; font-size: 18px; cursor: pointer; margin-top: 20px; }
+    .result { margin-top: 30px; font-size: 24px; font-weight: bold; color: #ff5722; }
+  </style>
+</head>
+<body>
+  <h1>🍽️ 오늘 저녁 뭐 먹지?</h1>
+  <button onclick="pickMenu()">추천받기</button>
+  <div class="result" id="result"></div>
+
+  <script>
+    const menus = ["김치찌개", "불고기", "초밥", "치킨", "피자", "짜장면", "라면", "쌈밥", "칼국수", "삼겹살"];
+
+    function pickMenu() {
+      const randomMenu = menus[Math.floor(Math.random() * menus.length)];
+      document.getElementById("result").innerText = "오늘의 추천: " + randomMenu;
+    }
+  </script>
+</body>
+</html>
